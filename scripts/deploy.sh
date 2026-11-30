@@ -30,7 +30,7 @@ else
   git worktree add --detach "$WT"
   git -C "$WT" checkout --orphan gh-pages
 fi
-git -C "$WT" rm -rq --ignore-unmatch . 
+git -C "$WT" rm -rqf --ignore-unmatch .
 cp -R dist/. "$WT"/
 git -C "$WT" add -A
 git -C "$WT" commit -qm "Deploy ${VERSION} from ${SRC_SHA}"
