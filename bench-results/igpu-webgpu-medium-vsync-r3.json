@@ -1,0 +1,122 @@
+{
+  "label": "igpu-webgpu-medium-vsync-r3",
+  "options": {
+    "gpu": "low-power",
+    "vsync": true
+  },
+  "viewport": "1280x720@1.5",
+  "vsync": true,
+  "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "backend": "webgpu",
+  "width": 1920,
+  "height": 1080,
+  "results": [
+    {
+      "id": "solar-lotus",
+      "frames": 479,
+      "meanMs": 10.45,
+      "p50Ms": 8.4,
+      "p95Ms": 16.8,
+      "p99Ms": 17.9,
+      "fps": 95.7,
+      "hitches": 0
+    },
+    {
+      "id": "fire-vortex",
+      "frames": 532,
+      "meanMs": 9.41,
+      "p50Ms": 8.4,
+      "p95Ms": 16.7,
+      "p99Ms": 16.9,
+      "fps": 106.2,
+      "hitches": 0
+    },
+    {
+      "id": "spiral-galaxy",
+      "frames": 550,
+      "meanMs": 9.11,
+      "p50Ms": 8.3,
+      "p95Ms": 16.7,
+      "p99Ms": 16.8,
+      "fps": 109.8,
+      "hitches": 0
+    },
+    {
+      "id": "storm-orb",
+      "frames": 455,
+      "meanMs": 10.99,
+      "p50Ms": 8.5,
+      "p95Ms": 16.8,
+      "p99Ms": 24.9,
+      "fps": 91,
+      "hitches": 0
+    },
+    {
+      "id": "black-hole",
+      "frames": 488,
+      "meanMs": 10.26,
+      "p50Ms": 8.4,
+      "p95Ms": 16.7,
+      "p99Ms": 17.3,
+      "fps": 97.4,
+      "hitches": 0
+    },
+    {
+      "id": "sunset-ocean",
+      "frames": 456,
+      "meanMs": 10.98,
+      "p50Ms": 8.5,
+      "p95Ms": 16.9,
+      "p99Ms": 17.7,
+      "fps": 91.1,
+      "hitches": 0
+    },
+    {
+      "id": "aurora",
+      "frames": 333,
+      "meanMs": 15.02,
+      "p50Ms": 13.4,
+      "p95Ms": 30.5,
+      "p99Ms": 38.8,
+      "fps": 66.6,
+      "hitches": 9
+    },
+    {
+      "id": "neon-horizon",
+      "frames": 272,
+      "meanMs": 18.4,
+      "p50Ms": 11.6,
+      "p95Ms": 42.4,
+      "p99Ms": 91.7,
+      "fps": 54.3,
+      "hitches": 26
+    },
+    {
+      "id": "warp-tunnel",
+      "frames": 220,
+      "meanMs": 22.88,
+      "p50Ms": 18.8,
+      "p95Ms": 56.1,
+      "p99Ms": 74,
+      "fps": 43.7,
+      "hitches": 35
+    },
+    {
+      "id": "nebula-drift",
+      "frames": 153,
+      "meanMs": 32.78,
+      "p50Ms": 18.5,
+      "p95Ms": 120.9,
+      "p99Ms": 189.2,
+      "fps": 30.5,
+      "hitches": 43
+    }
+  ],
+  "adapter": {
+    "vendor": "intel",
+    "architecture": "xe-lpg"
+  },
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "errors": [],
+  "date": "2026-11-30T18:28:31.712Z"
+}

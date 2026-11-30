@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Ten real-time GPU effects built with Three.js WebGPU and TSL node shaders, with automatic WebGL 2 fallback." />
+    <meta property="og:title" content="VFX Playground" />
+    <meta property="og:description" content="Ten real-time GPU effects — including a solar lotus blooming over a glowing magic circle." />
+    <meta property="og:image" content="./og.jpg" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>VFX Playground</title>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="ui"></div>
+    <div id="fatal" class="fatal" hidden>
+      <h1>VFX Playground</h1>
+      <p></p>
+      <img src="./og.jpg" alt="Still of the Solar Lotus effect" />
+    </div>
+    <noscript><div class="fatal"><h1>VFX Playground</h1><p>This playground needs JavaScript and a GPU-enabled browser.</p></div></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+bench-results/*.png
+*.log
+bench-results/shots/
+bench-results/nogpu/

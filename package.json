@@ -1,0 +1,32 @@
+{
+  "name": "webgpu-vfx-playground",
+  "version": "1.0.0",
+  "description": "Real-time GPU VFX playground built with Three.js (WebGPU renderer + TSL), with automatic WebGL 2 fallback.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "bench": "node scripts/bench.mjs",
+    "test": "node scripts/test-perf.mjs",
+    "smoke": "node scripts/shoot.mjs http://localhost:4173/ bench-results/shots webgpu",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "playwright-core": "1.65.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harnessgrid/webgpu-vfx-playground.git"
+  },
+  "homepage": "https://harnessgrid.github.io/webgpu-vfx-playground/"
+}

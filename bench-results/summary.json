@@ -1,0 +1,517 @@
+{
+  "dgpu-webgpu-medium": {
+    "runs": 1,
+    "backend": "webgpu",
+    "adapter": {
+      "vendor": "nvidia",
+      "architecture": "lovelace"
+    },
+    "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028A1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvas": "1920x1080",
+    "vsync": false,
+    "effects": [
+      {
+        "id": "solar-lotus",
+        "medianFps": 192.2,
+        "bestFps": 192.2,
+        "worstFps": 192.2,
+        "medianMeanMs": 5.2,
+        "medianP95Ms": 9.7,
+        "hitches": "0"
+      },
+      {
+        "id": "fire-vortex",
+        "medianFps": 212.6,
+        "bestFps": 212.6,
+        "worstFps": 212.6,
+        "medianMeanMs": 4.7,
+        "medianP95Ms": 10.1,
+        "hitches": "3"
+      },
+      {
+        "id": "spiral-galaxy",
+        "medianFps": 204.8,
+        "bestFps": 204.8,
+        "worstFps": 204.8,
+        "medianMeanMs": 4.88,
+        "medianP95Ms": 8.1,
+        "hitches": "0"
+      },
+      {
+        "id": "storm-orb",
+        "medianFps": 183.3,
+        "bestFps": 183.3,
+        "worstFps": 183.3,
+        "medianMeanMs": 5.46,
+        "medianP95Ms": 11.1,
+        "hitches": "2"
+      },
+      {
+        "id": "black-hole",
+        "medianFps": 191.3,
+        "bestFps": 191.3,
+        "worstFps": 191.3,
+        "medianMeanMs": 5.23,
+        "medianP95Ms": 11.1,
+        "hitches": "0"
+      },
+      {
+        "id": "sunset-ocean",
+        "medianFps": 169.8,
+        "bestFps": 169.8,
+        "worstFps": 169.8,
+        "medianMeanMs": 5.89,
+        "medianP95Ms": 10.5,
+        "hitches": "4"
+      },
+      {
+        "id": "aurora",
+        "medianFps": 241.9,
+        "bestFps": 241.9,
+        "worstFps": 241.9,
+        "medianMeanMs": 4.13,
+        "medianP95Ms": 9.3,
+        "hitches": "0"
+      },
+      {
+        "id": "neon-horizon",
+        "medianFps": 196.4,
+        "bestFps": 196.4,
+        "worstFps": 196.4,
+        "medianMeanMs": 5.09,
+        "medianP95Ms": 9.5,
+        "hitches": "0"
+      },
+      {
+        "id": "warp-tunnel",
+        "medianFps": 244.5,
+        "bestFps": 244.5,
+        "worstFps": 244.5,
+        "medianMeanMs": 4.09,
+        "medianP95Ms": 7.1,
+        "hitches": "0"
+      },
+      {
+        "id": "nebula-drift",
+        "medianFps": 213.5,
+        "bestFps": 213.5,
+        "worstFps": 213.5,
+        "medianMeanMs": 4.68,
+        "medianP95Ms": 8.7,
+        "hitches": "0"
+      }
+    ]
+  },
+  "igpu-webgl2-medium": {
+    "runs": 1,
+    "backend": "webgl2",
+    "adapter": {
+      "vendor": "intel",
+      "architecture": "xe-lpg"
+    },
+    "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvas": "1920x1080",
+    "vsync": false,
+    "effects": [
+      {
+        "id": "solar-lotus",
+        "medianFps": 401.4,
+        "bestFps": 401.4,
+        "worstFps": 401.4,
+        "medianMeanMs": 2.49,
+        "medianP95Ms": 4.4,
+        "hitches": "1"
+      },
+      {
+        "id": "fire-vortex",
+        "medianFps": 206,
+        "bestFps": 206,
+        "worstFps": 206,
+        "medianMeanMs": 4.85,
+        "medianP95Ms": 4.9,
+        "hitches": "5"
+      },
+      {
+        "id": "spiral-galaxy",
+        "medianFps": 377.6,
+        "bestFps": 377.6,
+        "worstFps": 377.6,
+        "medianMeanMs": 2.65,
+        "medianP95Ms": 3.7,
+        "hitches": "6"
+      },
+      {
+        "id": "storm-orb",
+        "medianFps": 325.7,
+        "bestFps": 325.7,
+        "worstFps": 325.7,
+        "medianMeanMs": 3.07,
+        "medianP95Ms": 5.5,
+        "hitches": "3"
+      },
+      {
+        "id": "black-hole",
+        "medianFps": 123.3,
+        "bestFps": 123.3,
+        "worstFps": 123.3,
+        "medianMeanMs": 8.11,
+        "medianP95Ms": 3.2,
+        "hitches": "3"
+      },
+      {
+        "id": "sunset-ocean",
+        "medianFps": 52.1,
+        "bestFps": 52.1,
+        "worstFps": 52.1,
+        "medianMeanMs": 19.21,
+        "medianP95Ms": 4.3,
+        "hitches": "2"
+      },
+      {
+        "id": "aurora",
+        "medianFps": 54.2,
+        "bestFps": 54.2,
+        "worstFps": 54.2,
+        "medianMeanMs": 18.45,
+        "medianP95Ms": 4.2,
+        "hitches": "1"
+      },
+      {
+        "id": "neon-horizon",
+        "medianFps": 71.3,
+        "bestFps": 71.3,
+        "worstFps": 71.3,
+        "medianMeanMs": 14.02,
+        "medianP95Ms": 17.9,
+        "hitches": "14"
+      },
+      {
+        "id": "warp-tunnel",
+        "medianFps": 302.3,
+        "bestFps": 302.3,
+        "worstFps": 302.3,
+        "medianMeanMs": 3.31,
+        "medianP95Ms": 2,
+        "hitches": "5"
+      },
+      {
+        "id": "nebula-drift",
+        "medianFps": 191.6,
+        "bestFps": 191.6,
+        "worstFps": 191.6,
+        "medianMeanMs": 5.22,
+        "medianP95Ms": 13.4,
+        "hitches": "3"
+      }
+    ]
+  },
+  "igpu-webgpu-low": {
+    "runs": 1,
+    "backend": "webgpu",
+    "adapter": {
+      "vendor": "intel",
+      "architecture": "xe-lpg"
+    },
+    "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvas": "1920x1080",
+    "vsync": false,
+    "effects": [
+      {
+        "id": "solar-lotus",
+        "medianFps": 17.9,
+        "bestFps": 17.9,
+        "worstFps": 17.9,
+        "medianMeanMs": 55.91,
+        "medianP95Ms": 135,
+        "hitches": "51"
+      },
+      {
+        "id": "fire-vortex",
+        "medianFps": 51.1,
+        "bestFps": 51.1,
+        "worstFps": 51.1,
+        "medianMeanMs": 19.56,
+        "medianP95Ms": 45.1,
+        "hitches": "23"
+      },
+      {
+        "id": "spiral-galaxy",
+        "medianFps": 98.8,
+        "bestFps": 98.8,
+        "worstFps": 98.8,
+        "medianMeanMs": 10.12,
+        "medianP95Ms": 18.4,
+        "hitches": "9"
+      },
+      {
+        "id": "storm-orb",
+        "medianFps": 48.4,
+        "bestFps": 48.4,
+        "worstFps": 48.4,
+        "medianMeanMs": 20.66,
+        "medianP95Ms": 38.6,
+        "hitches": "21"
+      },
+      {
+        "id": "black-hole",
+        "medianFps": 37.2,
+        "bestFps": 37.2,
+        "worstFps": 37.2,
+        "medianMeanMs": 26.86,
+        "medianP95Ms": 36.9,
+        "hitches": "24"
+      },
+      {
+        "id": "sunset-ocean",
+        "medianFps": 40.1,
+        "bestFps": 40.1,
+        "worstFps": 40.1,
+        "medianMeanMs": 24.96,
+        "medianP95Ms": 35.4,
+        "hitches": "19"
+      },
+      {
+        "id": "aurora",
+        "medianFps": 53.3,
+        "bestFps": 53.3,
+        "worstFps": 53.3,
+        "medianMeanMs": 18.77,
+        "medianP95Ms": 27.9,
+        "hitches": "6"
+      },
+      {
+        "id": "neon-horizon",
+        "medianFps": 74.9,
+        "bestFps": 74.9,
+        "worstFps": 74.9,
+        "medianMeanMs": 13.35,
+        "medianP95Ms": 22,
+        "hitches": "7"
+      },
+      {
+        "id": "warp-tunnel",
+        "medianFps": 127,
+        "bestFps": 127,
+        "worstFps": 127,
+        "medianMeanMs": 7.87,
+        "medianP95Ms": 13.9,
+        "hitches": "3"
+      },
+      {
+        "id": "nebula-drift",
+        "medianFps": 46,
+        "bestFps": 46,
+        "worstFps": 46,
+        "medianMeanMs": 21.74,
+        "medianP95Ms": 60.1,
+        "hitches": "23"
+      }
+    ]
+  },
+  "igpu-webgpu-medium": {
+    "runs": 3,
+    "backend": "webgpu",
+    "adapter": {
+      "vendor": "intel",
+      "architecture": "xe-lpg"
+    },
+    "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvas": "1920x1080",
+    "vsync": false,
+    "effects": [
+      {
+        "id": "solar-lotus",
+        "medianFps": 101.7,
+        "bestFps": 111.3,
+        "worstFps": 41.9,
+        "medianMeanMs": 9.83,
+        "medianP95Ms": 18.8,
+        "hitches": "3/7/29"
+      },
+      {
+        "id": "fire-vortex",
+        "medianFps": 116.4,
+        "bestFps": 125.3,
+        "worstFps": 49.2,
+        "medianMeanMs": 8.59,
+        "medianP95Ms": 17.1,
+        "hitches": "0/0/16"
+      },
+      {
+        "id": "spiral-galaxy",
+        "medianFps": 122.7,
+        "bestFps": 182.7,
+        "worstFps": 108.2,
+        "medianMeanMs": 8.15,
+        "medianP95Ms": 14.2,
+        "hitches": "0/4/0"
+      },
+      {
+        "id": "storm-orb",
+        "medianFps": 124.6,
+        "bestFps": 201.2,
+        "worstFps": 26.9,
+        "medianMeanMs": 8.03,
+        "medianP95Ms": 11.3,
+        "hitches": "22/0/0"
+      },
+      {
+        "id": "black-hole",
+        "medianFps": 95.4,
+        "bestFps": 182,
+        "worstFps": 75.3,
+        "medianMeanMs": 10.48,
+        "medianP95Ms": 17.1,
+        "hitches": "8/1/0"
+      },
+      {
+        "id": "sunset-ocean",
+        "medianFps": 111.7,
+        "bestFps": 196.1,
+        "worstFps": 100.9,
+        "medianMeanMs": 8.95,
+        "medianP95Ms": 12.7,
+        "hitches": "3/3/0"
+      },
+      {
+        "id": "aurora",
+        "medianFps": 117.7,
+        "bestFps": 232.4,
+        "worstFps": 104,
+        "medianMeanMs": 8.5,
+        "medianP95Ms": 12.7,
+        "hitches": "0/2/0"
+      },
+      {
+        "id": "neon-horizon",
+        "medianFps": 142.5,
+        "bestFps": 242.9,
+        "worstFps": 107.3,
+        "medianMeanMs": 7.02,
+        "medianP95Ms": 9.5,
+        "hitches": "0/2/0"
+      },
+      {
+        "id": "warp-tunnel",
+        "medianFps": 129.6,
+        "bestFps": 238.1,
+        "worstFps": 110.2,
+        "medianMeanMs": 7.71,
+        "medianP95Ms": 10.6,
+        "hitches": "0/3/0"
+      },
+      {
+        "id": "nebula-drift",
+        "medianFps": 107.5,
+        "bestFps": 212.5,
+        "worstFps": 106.6,
+        "medianMeanMs": 9.3,
+        "medianP95Ms": 13.8,
+        "hitches": "0/0/0"
+      }
+    ]
+  },
+  "igpu-webgpu-medium-vsync": {
+    "runs": 3,
+    "backend": "webgpu",
+    "adapter": {
+      "vendor": "intel",
+      "architecture": "xe-lpg"
+    },
+    "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvas": "1920x1080",
+    "vsync": true,
+    "effects": [
+      {
+        "id": "solar-lotus",
+        "medianFps": 46.5,
+        "bestFps": 95.7,
+        "worstFps": 33.9,
+        "medianMeanMs": 21.49,
+        "medianP95Ms": 38.3,
+        "hitches": "42/49/0"
+      },
+      {
+        "id": "fire-vortex",
+        "medianFps": 65.1,
+        "bestFps": 106.2,
+        "worstFps": 62.3,
+        "medianMeanMs": 15.36,
+        "medianP95Ms": 22.9,
+        "hitches": "2/2/0"
+      },
+      {
+        "id": "spiral-galaxy",
+        "medianFps": 62.1,
+        "bestFps": 109.8,
+        "worstFps": 61.3,
+        "medianMeanMs": 16.1,
+        "medianP95Ms": 26.9,
+        "hitches": "3/1/0"
+      },
+      {
+        "id": "storm-orb",
+        "medianFps": 71.4,
+        "bestFps": 91,
+        "worstFps": 69.7,
+        "medianMeanMs": 14,
+        "medianP95Ms": 19.9,
+        "hitches": "14/0/0"
+      },
+      {
+        "id": "black-hole",
+        "medianFps": 88.8,
+        "bestFps": 97.4,
+        "worstFps": 64.8,
+        "medianMeanMs": 11.27,
+        "medianP95Ms": 16.9,
+        "hitches": "0/0/0"
+      },
+      {
+        "id": "sunset-ocean",
+        "medianFps": 78.9,
+        "bestFps": 91.1,
+        "worstFps": 65.2,
+        "medianMeanMs": 12.67,
+        "medianP95Ms": 16.9,
+        "hitches": "0/11/0"
+      },
+      {
+        "id": "aurora",
+        "medianFps": 66.6,
+        "bestFps": 67.2,
+        "worstFps": 32.9,
+        "medianMeanMs": 15.02,
+        "medianP95Ms": 30.5,
+        "hitches": "2/36/9"
+      },
+      {
+        "id": "neon-horizon",
+        "medianFps": 65.9,
+        "bestFps": 86.8,
+        "worstFps": 54.3,
+        "medianMeanMs": 15.17,
+        "medianP95Ms": 26.7,
+        "hitches": "0/6/26"
+      },
+      {
+        "id": "warp-tunnel",
+        "medianFps": 65.4,
+        "bestFps": 98.8,
+        "worstFps": 43.7,
+        "medianMeanMs": 15.3,
+        "medianP95Ms": 27,
+        "hitches": "1/0/35"
+      },
+      {
+        "id": "nebula-drift",
+        "medianFps": 45.8,
+        "bestFps": 78.6,
+        "worstFps": 30.5,
+        "medianMeanMs": 21.85,
+        "medianP95Ms": 42.6,
+        "hitches": "0/21/43"
+      }
+    ]
+  }
+}
