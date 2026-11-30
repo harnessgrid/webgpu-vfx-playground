@@ -513,5 +513,108 @@
         "hitches": "0/21/43"
       }
     ]
+  },
+  "live-igpu-webgpu-medium": {
+    "runs": 1,
+    "backend": "webgpu",
+    "adapter": {
+      "vendor": "intel",
+      "architecture": "xe-lpg"
+    },
+    "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvas": "1920x1080",
+    "vsync": false,
+    "effects": [
+      {
+        "id": "solar-lotus",
+        "medianFps": 50.2,
+        "bestFps": 50.2,
+        "worstFps": 50.2,
+        "medianMeanMs": 19.92,
+        "medianP95Ms": 67.4,
+        "hitches": "34"
+      },
+      {
+        "id": "fire-vortex",
+        "medianFps": 23.5,
+        "bestFps": 23.5,
+        "worstFps": 23.5,
+        "medianMeanMs": 42.64,
+        "medianP95Ms": 99.9,
+        "hitches": "59"
+      },
+      {
+        "id": "spiral-galaxy",
+        "medianFps": 40.2,
+        "bestFps": 40.2,
+        "worstFps": 40.2,
+        "medianMeanMs": 24.88,
+        "medianP95Ms": 33.7,
+        "hitches": "13"
+      },
+      {
+        "id": "storm-orb",
+        "medianFps": 37.8,
+        "bestFps": 37.8,
+        "worstFps": 37.8,
+        "medianMeanMs": 26.43,
+        "medianP95Ms": 79.6,
+        "hitches": "26"
+      },
+      {
+        "id": "black-hole",
+        "medianFps": 34.7,
+        "bestFps": 34.7,
+        "worstFps": 34.7,
+        "medianMeanMs": 28.78,
+        "medianP95Ms": 45.1,
+        "hitches": "41"
+      },
+      {
+        "id": "sunset-ocean",
+        "medianFps": 154.5,
+        "bestFps": 154.5,
+        "worstFps": 154.5,
+        "medianMeanMs": 6.47,
+        "medianP95Ms": 11.8,
+        "hitches": "1"
+      },
+      {
+        "id": "aurora",
+        "medianFps": 140.3,
+        "bestFps": 140.3,
+        "worstFps": 140.3,
+        "medianMeanMs": 7.13,
+        "medianP95Ms": 17.6,
+        "hitches": "5"
+      },
+      {
+        "id": "neon-horizon",
+        "medianFps": 200.9,
+        "bestFps": 200.9,
+        "worstFps": 200.9,
+        "medianMeanMs": 4.98,
+        "medianP95Ms": 7.3,
+        "hitches": "0"
+      },
+      {
+        "id": "warp-tunnel",
+        "medianFps": 230,
+        "bestFps": 230,
+        "worstFps": 230,
+        "medianMeanMs": 4.35,
+        "medianP95Ms": 7.3,
+        "hitches": "0"
+      },
+      {
+        "id": "nebula-drift",
+        "medianFps": 89.1,
+        "bestFps": 89.1,
+        "worstFps": 89.1,
+        "medianMeanMs": 11.22,
+        "medianP95Ms": 14.5,
+        "hitches": "0"
+      }
+    ]
   }
 }

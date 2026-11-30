@@ -70,6 +70,10 @@ Benchmarks drive installed Chrome through `playwright-core` (`CHROME_PATH` overr
 
 The workspace defaults to a Canvas 2D software renderer for animated environments. This project uses WebGPU instead, because the brief asks for it and the effects need what Canvas 2D cannot provide: per-pixel lighting and ray marching at 1080p, GPU compute over 100k+ particles, and real-time bloom.
 
+## Release notes
+
+See [docs/RELEASE-1.0.0.md](docs/RELEASE-1.0.0.md) for verification results, benchmarks and rollback steps.
+
 ## License
 
 [MIT](LICENSE)
